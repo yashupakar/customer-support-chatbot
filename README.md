@@ -1,44 +1,50 @@
-# Customer Service FAQ Chatbot
+# AI Customer Support Chatbot with Ticket System
 
-A simple and interactive chatbot designed to assist customers by answering frequently asked questions. This chatbot uses natural language processing to recognize user intents and provide relevant responses. It is built with Flask for the backend, a JSON-based knowledge base for intents and responses, and a user-friendly HTML interface for interaction.
+An AI-powered customer support chatbot built using Flask and NLP techniques.  
+The system can answer user queries and automatically generate support tickets for unresolved issues.
 
-> ⚡ **Note:** There is an explanation to install this Web App below for developers, however you don't need to install anything to try this Web App!  
-> An online demo is available here: [Live Web App Deployment](https://customer-service-faq.zeabur.app/)
-## Features 
+---
 
-- **Interactive Chat Interface**: A clean and responsive chat interface for users to interact with the chatbot.
-- **Intent Recognition**: Uses tokenization to match user input with predefined intents in the knowledge base.
-- **Customizable Knowledge Base**: Easily update the `knowledge.json` file to add or modify intents and responses.
-- **Cross-Origin Resource Sharing (CORS)**: Enabled to allow seamless communication between the frontend and backend.
-- **Dockerized Deployment**: Easily deploy the chatbot using Docker.
+## 🔧 Modifications
+- Added ticket generation system for unresolved queries
+- Implemented sentiment analysis using TextBlob
+- Enhanced backend API using Flask
+- Improved chatbot response handling
 
-## Technology Stack
+---
 
-- ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)
-- ![Flask](https://img.shields.io/badge/Flask-2.0.3-green?logo=flask&logoColor=white)
-- ![HTML](https://img.shields.io/badge/HTML-5-orange?logo=html5&logoColor=white)
-- ![CSS](https://img.shields.io/badge/CSS-3-blue?logo=css3&logoColor=white)
-- ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript&logoColor=white)
-- ![Docker](https://img.shields.io/badge/Docker-20.10-blue?logo=docker&logoColor=white)
+## 🚀 Features
+- Interactive chat interface
+- Intent recognition using NLTK tokenization
+- Automatic ticket creation for unknown queries
+- Sentiment analysis (positive / negative / neutral)
+- JSON-based knowledge base
+- REST API communication between frontend and backend
 
-## Installation
+---
 
-1. ### Clone the repo:
-    ```sh
-    git clone https://github.com/Eduardo-J-Morales/Customer-Service-FAQ-Chatbot.git
-    cd Customer-Service-FAQ-Chatbot
-     ```
-    
-2. ### Install dependencies:
-    ```sh
-    pip install -r requirements.txt
-    ```
-    
-3. ### Run the app:
-    ```sh
-    python app.py
-    ```
+## 🧠 How it works
+1. User enters message in UI
+2. Request is sent to Flask API (`/chat`)
+3. NLP processing matches intent
+4. If matched → response returned
+5. If not → ticket created with ID + sentiment
 
-## Contributing
+---
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+## 🛠 Tech Stack
+- Python
+- Flask
+- NLTK
+- TextBlob
+- HTML, CSS, JavaScript
+
+---
+
+## 📦 Installation
+
+```sh
+git clone https://github.com/yashupakar/customer-support-chatbot.git
+cd customer-support-chatbot
+pip install -r requirements.txt
+python app.py
